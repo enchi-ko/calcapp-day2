@@ -40,3 +40,4 @@ built step by step by the learner. Keep changes small and explain them.
 5. **Never commit secrets**: no keys, passwords or tokens in code, tests or docs;
    `.env*` files stay out of git (already in `.gitignore`).
 6. Ask before deleting files, rewriting history, or changing the stack or the Dockerfile.
+7. Amounts are in euros, 2 decimals: €25.50.
