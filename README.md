@@ -1,3 +1,5 @@
+Hello from Enchi 👋
+
 # CalcApp starter
 
 Public starter of **CalcApp**, the running example of the AI4SE course
