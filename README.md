@@ -55,3 +55,10 @@ It listens on `$PORT` (default **3000**) and has a health check on `GET /`
 
 See [AGENTS.md](AGENTS.md) (read by opencode): TDD, one branch per task, never commit
 to `main` directly, never commit secrets.
+
+## Rules
+1. TDD: failing test first, never weaken a test
+2. `npm run test:run` and `npm run lint` pass before a commit
+3. One branch per task — never commit directly to main
+4. Never commit secrets (.env* stays out of git)
+5. Amounts are in euros, 2 decimals: €25.50.
