@@ -40,3 +40,17 @@ built step by step by the learner. Keep changes small and explain them.
 5. **Never commit secrets**: no keys, passwords or tokens in code, tests or docs;
    `.env*` files stay out of git (already in `.gitignore`).
 6. Ask before deleting files, rewriting history, or changing the stack or the Dockerfile.
+7. Amounts are in euros, 2 decimals: €25.50.
+
+## Currency constrains
+then: Write a formatAmount function that formats an amount of money. Show the code and the result for 25.5. Do not create or change any file.
+
+## Testing rules
+- Write the test BEFORE the implementation (an empty shell next to the test is fine)
+- Vitest + React Testing Library; tests go in tests/
+- Use fireEvent from @testing-library/react
+- Import from react-router (NOT react-router-dom)
+- Never install Jest; never skip, weaken or delete a test
+- Run tests with `npm run test:run` (never watch mode)
+
+
